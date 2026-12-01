@@ -2,12 +2,13 @@ import { Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Drink } from './interface/Drinks.interface';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root',
 })
 export class DrinksService {
-  private apiUrl = 'http://localhost:3000/drinks'
+  private apiUrl = `${environment.apiUrl}/drinks`;
   constructor(private http: HttpClient) {}
 //  Get a list of drinks
   getDrinks(category?: string, subcat?: string): Observable<Drink[]> {
