@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://ADRESSE-DE-TON-FUTUR-BACKEND'
+  apiUrl: 'https://the-gentle-cup-production.up.railway.app'
 };
