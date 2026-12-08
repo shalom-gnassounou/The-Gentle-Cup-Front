@@ -1,6 +1,7 @@
 # The Gentle Cup – Frontend
 
 Frontend application built with Angular for managing recipes, users, and data visualization within The Gentle Cup project.
+Demo online : https://the-gentle-cup.netlify.app/
 
 ## Overview
 This Angular application provides a clean and responsive interface for interacting with the backend API.  
